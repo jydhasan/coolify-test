@@ -2,7 +2,7 @@
 
 client_id = "759af517f7fc6bd87c657291da41f683"
 name = "coolify-test"
-application_url = "https://example.com"
+application_url = "https://bhch6wwk00fqvikmvziag85w.187.127.177.63.sslip.io"
 embedded = true
 
 [access_scopes]
@@ -45,8 +45,7 @@ api_version = "2026-07"
   topics = [ "app/scopes_update" ]
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://bhch6wwk00fqvikmvziag85w.187.127.177.63.sslip.io/api/auth" ]
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true
